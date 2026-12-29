@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import './Home.css';
-import '../components/Navbar'
-import Navbar from "../components/Navbar.jsx";
-import Footer from "../components/Footer.jsx";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import UrlInput from "../components/UrlInput";
 
 function Home() {
+    const [url, setUrl] = useState('');
+
     return (
         <main className="home-page">
             <Navbar />
@@ -14,6 +17,10 @@ function Home() {
                 <p className="hero-description">
                     Shorten long URLs into simple, shareable links.
                 </p>
+
+                <div className="mt-4">
+                    <UrlInput url={url} onUrlChange={setUrl} />
+                </div>
 
                 <div className="hero-placeholder">
                     <p>Simple. Fast. Reliable.</p>
