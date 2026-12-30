@@ -1,0 +1,22 @@
+.url-result {
+    max-width: 650px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.url-result input {
+    min-height: 45px;
+    color: #2563eb;
+    background-color: #f8fafc;
+    font-weight: 500;
+}
+
+.url-result button {
+    min-width: 90px;
+    min-height: 45px;
+    white-space: nowrap;
+}

@@ -68,7 +68,6 @@ function Home() {
                             {isLoading ? 'Processing' : 'Shorten'}
                         </button>
                     </form>
-
                 </div>
 
                 <div className="hero-placeholder">
