@@ -20,3 +20,18 @@
     min-height: 45px;
     white-space: nowrap;
 }
+
+.tag-section {
+    text-align: left;
+}
+
+.tag-section .form-control {
+    min-height: 45px;
+    border-radius: 8px;
+}
+
+.tag-section small {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.85rem;
+}

@@ -4,11 +4,13 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import UrlInput from "../components/UrlInput";
 import {validateUrl} from "../util/urlValidator";
+// import UrlResult from '../components/UrlResult';
 
 function Home() {
     const [url, setUrl] = useState('');
     const [error, setError] = useState('');
     const [isLoading, setIsLoading] = useState(false);
+    // const [shortUrl, setShortUrl] = useState('http://localhost:8081/Ab12Xy');
 
     const handleShorten = (event) => {
         event.preventDefault();
@@ -68,6 +70,8 @@ function Home() {
                             {isLoading ? 'Processing' : 'Shorten'}
                         </button>
                     </form>
+
+                    {/*<UrlResult shortUrl={shortUrl} />*/}
                 </div>
 
                 <div className="hero-placeholder">
